@@ -1,7 +1,3 @@
-[h2]Edición con héroes DLC: Darkest Refined[/h2]
-Para la edición completa con héroes DLC, cancela la suscripción a este mod Rebalance y suscríbete a Darkest Refined abajo; después actívalo. No actives ambos mods a la vez. Se requieren los DLC correspondientes.
-[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3828956017]Darkest Refined[/url]
-
 [h2]Los héroes DLC pasan a mods individuales[/h2]
 El paquete anterior no funcionaba sin todos sus DLC. Con el cambio a Darkest Refined, este mod cubre ahora los 15 héroes del juego base sin requerir DLC. Siento los ajustes adicionales; seguiré comunicándome con ustedes y actualizando el mod.
 
@@ -30,10 +26,11 @@ Seguiré jugando, comprobando y refinando el mod en busca del equilibrio perfect
 [h2]Qué cambia la versión publicada[/h2]
 Los intervalos abarcan niveles de habilidad 1–5. ACC y CRIT son del nivel 1 salvo indicación. Se usan nombres ingleses de habilidades para identificarlas sin ambigüedad.
 [list]
-[*][b]Más formas de sostener al grupo.[/b] Battle Heal del Cruzado cura 3–4→6–7 PV y aumenta la PROT del objetivo, apoyando su uso como sanador principal con abalorios. Fortifying Vapours de la Anticuaria cura y amplifica toda la curación que recibe el objetivo, acumulándose con cada uso. La venda de la Arbalestera cura hemorragias; Rallying Flare alivia 2/2/3/3/4 de estrés de forma garantizada a todo el grupo, incluida ella. El Hombre de armas puede repetir Bolster.
+[*][b]Más formas de sostener al grupo.[/b] Battle Heal del Cruzado cura 3–4→6–7 PV y aumenta la PROT del objetivo, apoyando su uso como sanador principal con abalorios. Fortifying Vapours de la Anticuaria cura y amplifica toda la curación que recibe el objetivo, acumulándose con cada uso. La venda de la Arbalestera cura hemorragias; Rallying Flare alivia 2/2/3/3/4 de estrés de forma garantizada a todo el grupo, incluida ella. Desde las posiciones 3–4, su Sniper Shot puede apuntar a enemigos en las posiciones 1–4 e ignora la guardia. El Hombre de armas puede repetir Bolster.
 [*][b]Apoyo que abre armaduras.[/b] El Ocultista reduce PROT en 25–35 puntos. La Vestal combina reducción de esquiva, revelación y quemadura 1/1/2/2/3. El ataque que activa la represalia del Hombre de armas reduce PROT en 15–25 puntos a una víctima; su grito reduce ACC en 5–10 durante 2 turnos. La puñalada de la Anticuaria ya no reduce armadura.
-[*][b]Héroes conocidos, otras estrategias.[/b] El Bandolero prepara la represalia sin moverse. Su tajo alcanza la posición 3 con ACC 90, daño 0% y CRIT 5%; su ataque de hemorragia conserva daño −15% y CRIT 0% del original, con mayor ACC. El Cazarrecompensas lanza su granada desde posiciones 2–4 y abrojos desde cualquiera. El Bufón alivia estrés desde las posiciones 3–4; Solo funciona desde cualquiera y desordena al enemigo en vez de ralentizarlo. Point Blank Shot empuja 3 posiciones. El Leproso tiene ACC 80 en sus dos tajos, 90 en Purge y Sunder; Sunder: PROT −30–50 puntos por 3 turnos; probabilidad de debilitamiento 130–170%.
-[*][b]La Vestal elige apoyo o preparación.[/b] Illumination: ACC 95, reducción de esquiva y quemadura. Hand of Light: ACC 90, daño −40%, para atacar y preparar los siguientes golpes.
+[*][b]Héroes conocidos, otras estrategias.[/b] El Bandolero prepara la represalia sin moverse. La represalia de Tracking Shot y Retribution (Hombre de armas) tiene una duración base de 4 turnos para que queden 3 tras activarla. Su tajo alcanza la posición 3 con ACC 90, daño 0% y CRIT 5%; su ataque de hemorragia conserva daño −15% y CRIT 0% del original, con mayor ACC. El Cazarrecompensas lanza su granada desde posiciones 2–4 y abrojos desde cualquiera. El Bufón alivia estrés desde las posiciones 3–4; Solo funciona desde cualquiera y desordena al enemigo en vez de ralentizarlo. Point Blank Shot empuja 3 posiciones. El Leproso tiene ACC 80 en sus dos tajos, 90 en Purge y Sunder; Sunder: PROT −30–50 puntos por 3 turnos; probabilidad de debilitamiento 130–170%.
+[*][b]Maestro canino.[/b] Hound’s Rush tiene un modificador de daño de −20% y Hound’s Harry de −85%. Hound’s Rush se usa desde las posiciones 2–4 y Hound’s Harry desde cualquiera. Ambos empiezan con ACC 85.
+[*][b]La Vestal elige apoyo o preparación.[/b] Illumination: ACC 95, reducción de esquiva y quemadura. Hand of Light: ACC 90, daño −40%, para atacar y preparar los siguientes golpes. Judgement recupera su modificador de daño original de −25% en los cinco niveles.
 [/list]
 
 [h2]Anticuaria y Abominación: la dirección[/h2]

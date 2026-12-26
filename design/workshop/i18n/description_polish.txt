@@ -1,7 +1,3 @@
-[h2]Wersja z bohaterami DLC: Darkest Refined[/h2]
-Aby grać w pełną wersję z bohaterami DLC, anuluj subskrypcję tego moda Rebalance, a następnie zasubskrybuj i włącz Darkest Refined poniżej. Nie włączaj obu modów jednocześnie. Wymagane są odpowiednie DLC.
-[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3828956017]Darkest Refined[/url]
-
 [h2]Bohaterowie DLC są teraz w osobnych modach[/h2]
 Poprzedni wspólny pakiet nie działał bez wszystkich wymaganych DLC. Przy zmianie marki na Darkest Refined ten mod wydzielono: obejmuje teraz 15 bohaterów podstawowej gry i nie wymaga DLC. Przepraszam za dodatkową konfigurację. Będę nadal rozmawiać z wami i aktualizować mod.
 
@@ -30,10 +26,11 @@ Będę dalej grać, sprawdzać i poprawiać mod, dążąc do idealnego balansu. 
 [h2]Co zmienia opublikowana wersja[/h2]
 Zakresy dotyczą poziomów umiejętności 1–5. ACC i CRIT podano dla poziomu 1, chyba że zaznaczono inaczej. Angielskie nazwy pozwalają jednoznacznie wskazać umiejętności.
 [list]
-[*][b]Więcej sposobów utrzymania drużyny.[/b] Battle Heal Krzyżowca leczy 3–4→6–7 PŻ i zwiększa PROT celu; z leczniczymi błyskotkami wspiera rolę głównego uzdrowiciela. Fortifying Vapours Antykwariuszki leczy i wzmacnia całe leczenie otrzymywane przez cel, kumulując się z każdym użyciem. Bandaż Kuszniczki leczy krwawienie; Rallying Flare gwarantuje redukcję stresu o 2/2/3/3/4 całej drużynie, także jej samej. Zbrojmistrz może powtarzać Bolster.
+[*][b]Więcej sposobów utrzymania drużyny.[/b] Battle Heal Krzyżowca leczy 3–4→6–7 PŻ i zwiększa PROT celu; z leczniczymi błyskotkami wspiera rolę głównego uzdrowiciela. Fortifying Vapours Antykwariuszki leczy i wzmacnia całe leczenie otrzymywane przez cel, kumulując się z każdym użyciem. Bandaż Kuszniczki leczy krwawienie; Rallying Flare gwarantuje redukcję stresu o 2/2/3/3/4 całej drużynie, także jej samej. Z pozycji 3–4 Kuszniczka może użyć Sniper Shot przeciw wrogom na pozycjach 1–4, omijając ich osłonę. Zbrojmistrz może powtarzać Bolster.
 [*][b]Wsparcie przełamuje pancerz.[/b] Okultysta obniża PROT o 25–35 punktów. Kapłanka łączy redukcję uniku, ujawnienie i podpalenie 1/1/2/2/3. Atak włączający ripostę Zbrojmistrza obniża PROT jednej ofiary o 15–25 punktów; jego ryk zmniejsza ACC o 5–10 na 2 tury. Pchnięcie Antykwariuszki nie osłabia pancerza.
-[*][b]Znani bohaterowie, inne style.[/b] Oprych przygotowuje ripostę bez ruchu. Jego cięcie sięga pozycji 3 z ACC 90, obrażeniami 0% i CRIT 5%; atak krwawiący zachowuje oryginalne obrażenia −15% i CRIT 0%, z wyższą ACC. Łowca Nagród rzuca granat z pozycji 2–4, kolczatki z dowolnej. Błazen leczy stres z pozycji 3–4; Solo działa wszędzie i tasuje szyk wroga zamiast go spowalniać. Point Blank Shot odpycha o 3 pozycje. Trędowaty ma ACC 80 w obu cięciach, 90 w Purge i Sunder; Sunder: PROT −30–50 punktów na 3 tury; szansa osłabienia 130–170%.
-[*][b]Kapłanka wybiera wsparcie lub przygotowanie.[/b] Illumination: ACC 95, redukcja uniku i podpalenie. Hand of Light: ACC 90, obrażenia −40%; atakuje i wzmacnia późniejsze uderzenia.
+[*][b]Znani bohaterowie, inne style.[/b] Oprych przygotowuje ripostę bez ruchu. Riposta z Tracking Shot i Retribution (Zbrojmistrz) ma bazowy czas trwania 4 tur, tak by po użyciu pozostały 3 tury. Jego cięcie sięga pozycji 3 z ACC 90, obrażeniami 0% i CRIT 5%; atak krwawiący zachowuje oryginalne obrażenia −15% i CRIT 0%, z wyższą ACC. Łowca Nagród rzuca granat z pozycji 2–4, kolczatki z dowolnej. Błazen leczy stres z pozycji 3–4; Solo działa wszędzie i tasuje szyk wroga zamiast go spowalniać. Point Blank Shot odpycha o 3 pozycje. Trędowaty ma ACC 80 w obu cięciach, 90 w Purge i Sunder; Sunder: PROT −30–50 punktów na 3 tury; szansa osłabienia 130–170%.
+[*][b]Łowczy.[/b] Modyfikator obrażeń wynosi −20% dla Hound’s Rush i −85% dla Hound’s Harry. Hound’s Rush działa z pozycji 2–4, a Hound’s Harry z dowolnej. Obie umiejętności mają celność 85 na poziomie 1.
+[*][b]Kapłanka wybiera wsparcie lub przygotowanie.[/b] Illumination: ACC 95, redukcja uniku i podpalenie. Hand of Light: ACC 90, obrażenia −40%; atakuje i wzmacnia późniejsze uderzenia. Judgement wraca do pierwotnego modyfikatora obrażeń −25% na wszystkich pięciu poziomach.
 [/list]
 
 [h2]Antykwariuszka i Abominacja: kierunek[/h2]
