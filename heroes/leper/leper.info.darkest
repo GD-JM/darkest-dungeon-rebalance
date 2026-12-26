@@ -66,11 +66,13 @@ combat_skill: .id "solemnity" .level 3 .type "melee" .atk 0% .dmg 0% .crit 0% .l
 combat_skill: .id "solemnity" .level 4 .type "melee" .atk 0% .dmg 0% .crit 0% .launch 12 .target  .is_crit_valid True  .effect "LeperHealSelf 5" "LeperHealSelfStress 5" .is_stall_invalidating false
 
 
-combat_skill: .id "intimidate" .level 0 .type "melee" .atk 90% .dmg -40% .crit 3% .launch 1 .target 1 .is_crit_valid True .effect "RB LEP Intimidate 1"
-combat_skill: .id "intimidate" .level 1 .type "melee" .atk 95% .dmg -40% .crit 4% .launch 1 .target 1 .is_crit_valid True .effect "RB LEP Intimidate 2"
-combat_skill: .id "intimidate" .level 2 .type "melee" .atk 100% .dmg -40% .crit 5% .launch 1 .target 1 .is_crit_valid True .effect "RB LEP Intimidate 3"
-combat_skill: .id "intimidate" .level 3 .type "melee" .atk 105% .dmg -40% .crit 6% .launch 1 .target 1 .is_crit_valid True .effect "RB LEP Intimidate 4"
-combat_skill: .id "intimidate" .level 4 .type "melee" .atk 110% .dmg -40% .crit 7% .launch 1 .target 1 .is_crit_valid True .effect "RB LEP Intimidate 5"
+combat_skill: .id "intimidate" .level 0 .type "melee" .atk 90% .dmg -40% .crit 0% .launch 1 .target 4 .is_crit_valid True .effect "Pull 3A"
+combat_skill: .id "intimidate" .level 1 .type "melee" .atk 95% .dmg -40% .crit 1% .launch 1 .target 4 .is_crit_valid True .effect "Pull 3B"
+combat_skill: .id "intimidate" .level 2 .type "melee" .atk 100% .dmg -40% .crit 2% .launch 1 .target 4 .is_crit_valid True .effect "Pull 3C"
+combat_skill: .id "intimidate" .level 3 .type "melee" .atk 105% .dmg -40% .crit 3% .launch 1 .target 4 .is_crit_valid True .effect "Pull 3D"
+combat_skill: .id "intimidate" .level 4 .type "melee" .atk 110% .dmg -40% .crit 4% .launch 1 .target 4 .is_crit_valid True .effect "Pull 3E"
+// LEP-011 Intimidate: rank 1 pulls rank 4 forward 3 for Chop. Mirror Purge ACC, damage, CRIT and move chance; only Purge clears corpses and grants ACC. Retire Sunder and its PROT debuff.
+// LEP-011 위협: 나병환자가 직접 후열 적을 끌어와 벤다. 방어 감소는 삭제하고 시체 제거와 명중 강화는 축출에만 남긴다. 아래 LEP-001~005 및 LEP-008의 옛 위협 설명은 변경 이력이다.
 // LEP-008 (2026-11-02): Sunder ACC85 -> 90 (90/95/100/105/110). Improve armour-shred delivery without changing PROT reduction, resistance roll, duration2, damage or rank1 restriction.
 // LEP-009 갑옷 쪼개기: 방어 감소 지속을 전 레벨 2턴에서 3턴으로 연장. 사용자 요청 "나병 방어도 감소 3턴으로 늘리고". 감소량·확률·명중·피해·사용열·대상열은 유지.
 // LEP-001 intimidate: 적 피해·속도 감소·은신 해제·자기 표식·자기 속도 전부 제거 -> 방어 무시 일격. 1열 -> 1열(축출과 같은 모션), 명중 75~95·치명 3~7%(토막치기와 같음), 피해 -20%. 방어 20% 넘는 적에게만 토막치기보다 셈. 나병환자는 서포터가 받쳐 주는 왕 — 은신 해제·약화는 정체성과 안 맞음 [제작자]

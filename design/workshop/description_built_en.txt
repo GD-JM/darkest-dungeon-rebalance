@@ -22,7 +22,7 @@ Example: Vestal's Judgement went from −25% to 0% damage, and Houndmaster's Hou
 [*][b]A skill should do what it looks like.[/b] Art and function match at a glance.
 Example: a bandage stops bleeding (Arbalest's Battlefield Bandage), and the Hellion, who never tires, no longer gets exhausted.
 [*][b]The lore sets the direction.[/b]
-Example: the Leper was once a king, so Intimidate became Sunder, a strike that leads the fight by cracking armor instead of a support debuff. The Antiquarian earns gold rather than fights, so she stays weak, and nothing in the Houndmaster's lore justifies extra bleed and blight resist.
+Example: the Leper can now pull a back-rank enemy into reach of his sword. The Antiquarian earns gold rather than fights, so she stays weak, and nothing in the Houndmaster's lore justifies extra bleed and blight resist.
 [*][b]Trinkets stay fixed; the patch fits around them.[/b] This keeps them compatible.
 Example: the Musketeer's trinkets boost debuff chance, so her new Smokescreen still carries a small accuracy debuff.
 [/list]
@@ -52,7 +52,7 @@ The images above show every changed skill, before and after.
 [b]Highwayman[/b] — ranged and melee builds both work: Tracking Shot grants riposte without moving.
 [b]Houndmaster[/b] — a ranged bleed specialist: his hounds bite any rank and make it bleed; Target Whistle makes the prey take more crits.
 [b]Jester[/b] — still the best stress healer, but Inspiring Tune works from rank 2 and Solo from any rank.
-[b]Leper[/b] — Intimidate is now Sunder, an armor-cracking strike, and Revenge's cost now grows with level, so it is usable early.
+[b]Leper[/b] — Intimidate pulls rank 4 forward 3 from rank 1, and Revenge's cost now grows with level, so it is usable early.
 [b]Man-at-Arms[/b] — the veteran who holds the line: Bolster is a repeatable party stress heal; Command adds protection.
 [b]Occultist[/b] — Vulnerability Hex lowers stun, bleed, blight and debuff resist, setting up the whole party.
 [b]Plague Doctor[/b] — Battlefield Medicine is the blight-cure heal (3–7) while the Arbalest covers bleed.

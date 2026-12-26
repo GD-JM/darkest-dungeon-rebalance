@@ -861,10 +861,9 @@
    },
    {
     "key": "leper|intimidate",
-    "name": "Sunder",
+    "name": "Intimidate",
     "icon": "seven",
     "old": [
-     "Intimidate",
      "ACC 95, DMG -85%, CRIT 0%",
      "Hits any rank, ignores stealth",
      "Target: DMG -20 to -33% (3 turns)",
@@ -872,12 +871,11 @@
      "Self-mark, self SPD +2-4, destealth"
     ],
     "new": [
-     "ACC 90, DMG -40%, CRIT 3%",
-     "Hits rank 1 only (no stealth bypass)",
-     "Target: PROT -30 to -50% (3 turns)",
-     "Debuff chance 130-170%",
-     "No SPD debuff",
-     "No self-mark, SPD buff or destealth"
+     "ACC 90, DMG -40%, CRIT 0%",
+     "From rank 1, hits rank 4 only",
+     "Pull 3 (100-140% chance)",
+     "No stealth bypass or debuffs",
+     "No self-mark or SPD buff"
     ]
    },
    {

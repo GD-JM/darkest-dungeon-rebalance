@@ -1,0 +1,70 @@
+{
+  "id": "LEP-011",
+  "decision": "adopted",
+  "original_quote": "다키스트 리파인과 리밸런싱 모두에 적용하고 싶은게 있어 나병환자 약화를 방패 부수기로 바꿨었잖아 이거를 다시 수정하고 싶어 3칸 당기기 기술로 바꾸고 싶어 4열에 있는 상대를 3칸 당기는 기술로 바꾸자. 축출과 정확히 반대되는 기술로 설계하고 싶어. 방어도 감소는 없애자 위협을 이렇게 수정하고 싶은데 축출과 정확히 반대되게 이러면 위협으로 4열을 당겨서 죽인 다음에 축출 하면 시체제거 하면서 3열 밀어서 3열 에 있는 애를 2열로 또 댕겨올 수 있잖아 혼자서 완결된 영웅이라는 나병환자의 컨셉과 또 맞아 떨어져서 이렇게 바꾸고 싶어 이러면 나병환자 약점인 3,4열 영향력 부족을 채울 수 있어",
+  "rationale_ko": "나병환자가 아군 1열에서 적 4열 하나를 3칸 당겨 직접 토막치기 사거리에 넣는다. 축출과 공격 수치와 이동 확률을 맞추고, 시체 제거와 명중 강화는 축출에만 남긴다. 방어 감소를 포기하며, 적 4열이 비거나 이동에 저항하면 연계할 수 없다.",
+  "source": {
+    "product": "codex",
+    "reference": "이어담, 나병환자 위협 변경 및 축출과의 구분 확정",
+    "session_id": "01a10741-76da-7e43-9500-98474ab3f383",
+    "message_id": null,
+    "event_id": "5829541173c1cdaa7f08a57c8163376a00f1756e0b62a745846564ab099689bc"
+  },
+  "context_quotes": [
+    {
+      "role": "user",
+      "text": "축출과 치명타 0%까지 맞추되 시체 제거와 명중 강화는 축출만",
+      "event_id": "212c166016681ffe5c85e5685392c802523a64f8947b183effb113423a04d963"
+    }
+  ],
+  "files": [
+    "design/branding/brand_content.json",
+    "design/changes/leper.md",
+    "design/retired/LEP-011/leper.ability.seven.png",
+    "design/retired/LEP-011/rebalance_leper.string_table.xml",
+    "design/workshop/all-hero-cards-audited-ko.json",
+    "design/workshop/all-hero-cards-audited.json",
+    "design/workshop/cards/heroes/13_leper.png",
+    "design/workshop/description_built_en.txt",
+    "design/workshop/description_built_ko.txt",
+    "design/workshop/description_en.txt",
+    "design/workshop/description_ko.txt",
+    "design/workshop/hero_cards.json",
+    "design/workshop/i18n/description_brazilian.txt",
+    "design/workshop/i18n/description_french.txt",
+    "design/workshop/i18n/description_german.txt",
+    "design/workshop/i18n/description_polish.txt",
+    "design/workshop/i18n/description_russian.txt",
+    "design/workshop/i18n/description_schinese.txt",
+    "design/workshop/i18n/description_spanish.txt",
+    "design/workshop/i18n/description_tchinese.txt",
+    "design/workshop/patch_notes_en.md",
+    "design/workshop/patch_notes_ko.md",
+    "design/workshop/refined-brand-audited.json",
+    "design/workshop/why.json",
+    "effects/rebalance_leper.effects.darkest",
+    "heroes/leper/leper.ability.seven.png",
+    "heroes/leper/leper.effects_edit.txt",
+    "heroes/leper/leper.info.darkest",
+    "localization/3821353035_brazilian.loc2",
+    "localization/3821353035_czech.loc2",
+    "localization/3821353035_english.loc2",
+    "localization/3821353035_french.loc2",
+    "localization/3821353035_german.loc2",
+    "localization/3821353035_italian.loc2",
+    "localization/3821353035_japanese.loc2",
+    "localization/3821353035_koreana.loc2",
+    "localization/3821353035_koreanb.loc2",
+    "localization/3821353035_polish.loc2",
+    "localization/3821353035_russian.loc2",
+    "localization/3821353035_schinese.loc2",
+    "localization/3821353035_spanish.loc2",
+    "localization/rebalance_leper.string_table.xml"
+  ],
+  "supersedes": [
+    "LEP-005",
+    "LEP-007",
+    "LEP-009",
+    "LEP-010"
+  ]
+}

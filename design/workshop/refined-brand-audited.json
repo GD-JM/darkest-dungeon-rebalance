@@ -617,19 +617,19 @@
       "rows": [
         [
           "THE PROBLEM",
-          "Intimidate was a support debuff that clashed with a king carried by his followers, and Revenge cost too much early on."
+          "A back-rank threat could stay out of reach while the Leper waited for help."
         ],
         [
           "THE DIRECTION",
-          "His lore sets the role: a front-line blow that leads the fight."
+          "Let him decide who faces his blade while he holds rank 1."
         ],
         [
           "THE SOLUTION, AND ITS PRICE",
-          "Intimidate becomes Sunder: a rank-1 strike that cracks PROT by 30–50% for 3 turns (130% chance). It no longer reaches every rank. Revenge's cost now grows with level."
+          "Intimidate pulls rank 4 forward 3. It trades armor reduction for a move check. Only Purge clears corpses and raises accuracy."
         ],
         [
           "NEW WAYS TO PLAY",
-          "Open armored foes for the whole party before the heavy swings land. Chop, Hew and Purge each gain 5 accuracy."
+          "Pull an enemy into range of Chop. Use Purge to send a front-line enemy back. Revenge costs less at early levels."
         ]
       ],
       "art": "leper_gate",

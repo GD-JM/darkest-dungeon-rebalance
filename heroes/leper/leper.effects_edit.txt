@@ -112,7 +112,13 @@ effect: .name "LeperHealSelfStress 5"  .target "performer" .curio_result_type "p
 
 //# ======================================================================
 //# 기술: 위협 (intimidate)
-//# 레벨별 효과: 1레벨 Leper Intimidate 1, Leper Intimidate Mark, Destealth, Leper Hype 1 | 2레벨 Leper Intimidate 2, Leper Intimidate Mark, Destealth, Leper Hype 2 | 3레벨 Leper Intimidate 3, Leper Intimidate Mark, Destealth, Leper Hype 3 | 4레벨 Leper Intimidate 4, Leper Intimidate Mark, Destealth, Leper Hype 4 | 5레벨 Leper Intimidate 5, Leper Intimidate Mark, Destealth, Leper Hype 5
+// LEP-011 1~5레벨은 바닐라 Pull 3A~3E만 사용한다. 약화 대신 이동 저항을 판정한다.
+effect: .name "Pull 3A"  .pull 3 .target "target" .chance 100%	.on_hit true .on_miss false .can_apply_on_death true
+effect: .name "Pull 3B"  .pull 3 .target "target" .chance 110%	.on_hit true .on_miss false .can_apply_on_death true
+effect: .name "Pull 3C"  .pull 3 .target "target" .chance 120%	.on_hit true .on_miss false .can_apply_on_death true
+effect: .name "Pull 3D"  .pull 3 .target "target" .chance 130%	.on_hit true .on_miss false .can_apply_on_death true
+effect: .name "Pull 3E"  .pull 3 .target "target" .chance 140%	.on_hit true .on_miss false .can_apply_on_death true
+//# 아래는 바닐라 위협 참고용, 현재 미연결
 effect: .name "Leper Intimidate 1" .target "target" .curio_result_type "negative" .chance 100% .duration 3  .combat_stat_buff 1 .speed_rating_add -3 .damage_low_multiply -20% .damage_high_multiply -20%	.on_hit true .on_miss false
 //#   원본 위치: effects/base.effects.darkest
 effect: .name "Leper Intimidate Mark" .target "performer" .curio_result_type "positive" .chance 100% .tag 1 .duration 4	.on_hit true .on_miss false .queue true
@@ -147,44 +153,6 @@ effect: .name "on_crit_acc"    .target "performer" .curio_result_type "positive"
 //#   원본 위치: effects/base.effects.darkest
 
 //# ======================================================================
-//# 리밸런스 신규 효과: 위협 방어 감소 (LEP-002)
-effect: .name "RB LEP Intimidate 1" .target "target" .curio_result_type "negative" .chance 130% .duration 3 .combat_stat_buff 1 .protection_rating_add -30% .on_hit true .on_miss false .queue true
-// LEP-010 (2026-11-05): Debuff chance 100/110/120/130/140 -> 130/140/150/160/170%, matching vanilla Target Whistle. Make the rank-1 armour-breaking hit reliable without increasing shred, duration or direct damage; accuracy and gear still matter.
-// LEP-009 (2026-11-05): Armour reduction duration 2 -> 3 turns at all levels; retain -30/35/40/45/50% and proc100..140. User requested a longer armour-shred window; no other skill change.
-// LEP-002 Intimidate: protection -15% for 2 turns (short, unlike the 3-turn marks; stays below armor-pierce specialists).
-// LEP-003 Protection -25% (raised with the hit lowered to Purge stats: dmg -40%, acc 85-105).
-// LEP-004 Duration 2 -> 3 turns: with the hit at -40% the debuff is the reason to use the skill.
-// LEP-005 Back to 2 turns with a heavier shred: protection -30%.
-effect: .name "RB LEP Intimidate 2" .target "target" .curio_result_type "negative" .chance 140% .duration 3 .combat_stat_buff 1 .protection_rating_add -35% .on_hit true .on_miss false .queue true
-// LEP-010 (2026-11-05): Debuff chance 100/110/120/130/140 -> 130/140/150/160/170%, matching vanilla Target Whistle. Make the rank-1 armour-breaking hit reliable without increasing shred, duration or direct damage; accuracy and gear still matter.
-// LEP-009 (2026-11-05): Armour reduction duration 2 -> 3 turns at all levels; retain -30/35/40/45/50% and proc100..140. User requested a longer armour-shred window; no other skill change.
-// LEP-002 Intimidate: protection -17% for 2 turns (short, unlike the 3-turn marks; stays below armor-pierce specialists).
-// LEP-003 Protection -27% (raised with the hit lowered to Purge stats: dmg -40%, acc 85-105).
-// LEP-004 Duration 2 -> 3 turns: with the hit at -40% the debuff is the reason to use the skill.
-// LEP-005 Back to 2 turns with a heavier shred: protection -35%.
-effect: .name "RB LEP Intimidate 3" .target "target" .curio_result_type "negative" .chance 150% .duration 3 .combat_stat_buff 1 .protection_rating_add -40% .on_hit true .on_miss false .queue true
-// LEP-010 (2026-11-05): Debuff chance 100/110/120/130/140 -> 130/140/150/160/170%, matching vanilla Target Whistle. Make the rank-1 armour-breaking hit reliable without increasing shred, duration or direct damage; accuracy and gear still matter.
-// LEP-009 (2026-11-05): Armour reduction duration 2 -> 3 turns at all levels; retain -30/35/40/45/50% and proc100..140. User requested a longer armour-shred window; no other skill change.
-// LEP-002 Intimidate: protection -20% for 2 turns (short, unlike the 3-turn marks; stays below armor-pierce specialists).
-// LEP-003 Protection -30% (raised with the hit lowered to Purge stats: dmg -40%, acc 85-105).
-// LEP-004 Duration 2 -> 3 turns: with the hit at -40% the debuff is the reason to use the skill.
-// LEP-005 Back to 2 turns with a heavier shred: protection -40%.
-effect: .name "RB LEP Intimidate 4" .target "target" .curio_result_type "negative" .chance 160% .duration 3 .combat_stat_buff 1 .protection_rating_add -45% .on_hit true .on_miss false .queue true
-// LEP-010 (2026-11-05): Debuff chance 100/110/120/130/140 -> 130/140/150/160/170%, matching vanilla Target Whistle. Make the rank-1 armour-breaking hit reliable without increasing shred, duration or direct damage; accuracy and gear still matter.
-// LEP-009 (2026-11-05): Armour reduction duration 2 -> 3 turns at all levels; retain -30/35/40/45/50% and proc100..140. User requested a longer armour-shred window; no other skill change.
-// LEP-002 Intimidate: protection -22% for 2 turns (short, unlike the 3-turn marks; stays below armor-pierce specialists).
-// LEP-003 Protection -32% (raised with the hit lowered to Purge stats: dmg -40%, acc 85-105).
-// LEP-004 Duration 2 -> 3 turns: with the hit at -40% the debuff is the reason to use the skill.
-// LEP-005 Back to 2 turns with a heavier shred: protection -45%.
-effect: .name "RB LEP Intimidate 5" .target "target" .curio_result_type "negative" .chance 170% .duration 3 .combat_stat_buff 1 .protection_rating_add -50% .on_hit true .on_miss false .queue true
-// LEP-010 (2026-11-05): Debuff chance 100/110/120/130/140 -> 130/140/150/160/170%, matching vanilla Target Whistle. Make the rank-1 armour-breaking hit reliable without increasing shred, duration or direct damage; accuracy and gear still matter.
-// LEP-009 (2026-11-05): Armour reduction duration 2 -> 3 turns at all levels; retain -30/35/40/45/50% and proc100..140. User requested a longer armour-shred window; no other skill change.
-// LEP-002 Intimidate: protection -25% for 2 turns (short, unlike the 3-turn marks; stays below armor-pierce specialists).
-// LEP-003 Protection -35% (raised with the hit lowered to Purge stats: dmg -40%, acc 85-105).
-// LEP-004 Duration 2 -> 3 turns: with the hit at -40% the debuff is the reason to use the skill.
-// LEP-005 Back to 2 turns with a heavier shred: protection -50%.
-
-
 //# ======================================================================
 //# 리밸런스 신규 효과: 복수 대가 레벨별 성장 (LEP-006)
 effect: .name "RB LEP Vulnerability 1" .target "performer" .curio_result_type "negative" .chance 100% .duration 1 .buff_duration_type combat_end .buff_ids "RB_LEP_DEF_VULN_1" "RB_LEP_DMG_VULN_1" .apply_once true .on_hit true .on_miss true .queue true
